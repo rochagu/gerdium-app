@@ -10,6 +10,10 @@ import CachedRequest from './lib/CachedRequest';
 import Request from './lib/Request';
 import TypedStore from './lib/TypedStore';
 
+const ALLOWED_RECIPES = new Set(['whatsapp', 'telegram', 'msteams', 'messenger']);
+const onlyAllowed = (list: RecipePreview[]): RecipePreview[] =>
+  list.filter(r => ALLOWED_RECIPES.has(r.id));
+
 export default class RecipePreviewsStore extends TypedStore {
   @observable allRecipePreviewsRequest = new CachedRequest(
     this.api.recipePreviews,
@@ -40,15 +44,15 @@ export default class RecipePreviewsStore extends TypedStore {
   }
 
   @computed get all(): RecipePreview[] {
-    return this.allRecipePreviewsRequest.execute().result || [];
+    return onlyAllowed(this.allRecipePreviewsRequest.execute().result || []);
   }
 
   @computed get featured(): RecipePreview[] {
-    return this.featuredRecipePreviewsRequest.execute().result || [];
+    return onlyAllowed(this.featuredRecipePreviewsRequest.execute().result || []);
   }
 
   @computed get searchResults(): RecipePreview[] {
-    return this.searchRecipePreviewsRequest.result || [];
+    return onlyAllowed(this.searchRecipePreviewsRequest.result || []);
   }
 
   @computed get dev(): Recipe[] {
