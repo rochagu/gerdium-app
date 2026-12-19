@@ -285,7 +285,7 @@ export const TRANSLATOR_ENGINE_GOOGLE = 'Google';
 export const TRANSLATOR_ENGINE_LIBRETRANSLATE = 'LibreTranslate';
 export const TRANSLATOR_ENGINE_NAMES = {
   [TRANSLATOR_ENGINE_LIBRETRANSLATE]:
-    'Ferdium Translator (Powered by LibreTranslate)',
+    'Gerdium Translator (Powered by LibreTranslate)',
   [TRANSLATOR_ENGINE_GOOGLE]: 'Google',
 };
 
@@ -548,7 +548,7 @@ export const FERDIUM_DEV_DOCS =
 
 export const FILE_SYSTEM_SETTINGS_TYPES = ['app', 'proxy', 'shortcuts'];
 
-export const LOCAL_SERVER = 'You are using Ferdium without a server';
+export const LOCAL_SERVER = 'You are using Gerdium without a server';
 export const SERVER_NOT_LOADED = 'Ferdium::SERVER_NOT_LOADED';
 
 export const ALLOWED_PROTOCOLS = ['https:', 'http:', 'ftp:', 'ferdium:'];
@@ -595,8 +595,8 @@ export const DEFAULT_APP_SETTINGS = {
   navigationBarManualActive: false,
   webviewPaddingSize: WEBVIEW_PADDING_SIZE_DEFAULT,
   serviceWebviewBorderRadius: SERVICE_WEBVIEW_BORDER_RADIUS_DEFAULT,
-  splitMode: false,
-  splitColumns: 3,
+  splitMode: true,
+  splitColumns: 2,
   fallbackLocale: 'en-US',
   beta: false,
   isAppMuted: false,

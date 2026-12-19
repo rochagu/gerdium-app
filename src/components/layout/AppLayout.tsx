@@ -76,7 +76,7 @@ interface IProps extends WrappedComponentProps, WithStylesProps<typeof styles> {
   isUpdateAvailable: boolean;
   updateVersion: string;
   isFullScreen: boolean;
-  sidebar: React.ReactElement;
+  sidebar: React.ReactElement | null;
   workspacesDrawer: React.ReactElement;
   services: React.ReactElement;
   showServicesUpdatedInfoBar: boolean;

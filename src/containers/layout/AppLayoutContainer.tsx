@@ -86,7 +86,8 @@ class AppLayoutContainer extends Component<IProps> {
       />
     );
 
-    const sidebar = (
+    const showSidebar = false;
+    const sidebar = showSidebar ? (
       <Sidebar
         services={services.allDisplayed}
         setActive={setActive}
@@ -119,7 +120,7 @@ class AppLayoutContainer extends Component<IProps> {
         showMessageBadgesEvenWhenMuted={ui.showMessageBadgesEvenWhenMuted}
         isTodosServiceActive={services.isTodosServiceActive || false}
       />
-    );
+    ) : null;
 
     const servicesContainer = (
       <Services

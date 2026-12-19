@@ -10,7 +10,13 @@ import CachedRequest from './lib/CachedRequest';
 import Request from './lib/Request';
 import TypedStore from './lib/TypedStore';
 
-const ALLOWED_RECIPES = new Set(['whatsapp', 'telegram', 'msteams', 'messenger']);
+const ALLOWED_RECIPES = new Set([
+  'whatsapp',
+  'telegram',
+  'msteams',
+  'messenger',
+  'jitsi',
+]);
 const onlyAllowed = (list: RecipePreview[]): RecipePreview[] =>
   list.filter(r => ALLOWED_RECIPES.has(r.id));
 
@@ -48,7 +54,9 @@ export default class RecipePreviewsStore extends TypedStore {
   }
 
   @computed get featured(): RecipePreview[] {
-    return onlyAllowed(this.featuredRecipePreviewsRequest.execute().result || []);
+    return onlyAllowed(
+      this.featuredRecipePreviewsRequest.execute().result || [],
+    );
   }
 
   @computed get searchResults(): RecipePreview[] {

@@ -2,7 +2,7 @@ directories:
   app: ./build
   output: ./out
 
-appId: "org.ferdium.ferdium-app"
+appId: "org.gerdium.gerdium-app"
 
 electronFuses:
   enableEmbeddedAsarIntegrityValidation: true
@@ -25,7 +25,7 @@ snapcraft:
       - camera
       - audio-record
       - removable-media
-    description: 'Ferdium is your cross-platform messaging app / former heir to the throne of Austria-Hungary which brings your chat & messaging services together into one application. For enabling webcam access you need to connect "camera" plug to snap, and for microphone with PulseAudio the "audio-record" plug. This can be done in Snap GUI or via command: `snap connect ferdium:camera; snap connect ferdium:audio-record`.'
+    description: 'Gerdium: mensageiro para WhatsApp, Telegram, Teams, Messenger e Jitsi Meet. Para webcam e microfone no Snap: snap connect gerdium:camera; snap connect gerdium:audio-record'
 
 nsis:
   perMachine: false
@@ -35,7 +35,7 @@ nsis:
 
 portable:
   artifactName: "${productName}-${os}-Portable-${version}-${arch}.${ext}"
-  unpackDirName: "Ferdium-Unpacked"
+  unpackDirName: "Gerdium-Unpacked"
 
 dmg:
   background: ./build-helpers/images/dmgInstaller.tiff
@@ -113,7 +113,7 @@ win:
 linux:
   icon: ./build-helpers/images/icons
   category: Network;InstantMessaging;
-  executableName: ferdium
+  executableName: gerdium
   synopsis: "Messaging app for WhatsApp, Slack, Telegram, Gmail, Google Chat, and many more."
   # Note: Please keep the description as a single-line string, as this will become the Comment in the ferdium.desktop Linux launcher file, which requires a single line.
   description: 'Desktop app bringing all your messaging services into one installable'

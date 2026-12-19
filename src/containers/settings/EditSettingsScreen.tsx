@@ -45,7 +45,7 @@ const debug = require('../../preload-safe-debug')('Ferdium:EditSettingsScreen');
 const messages = defineMessages({
   autoLaunchOnStart: {
     id: 'settings.app.form.autoLaunchOnStart',
-    defaultMessage: 'Launch Ferdium on start',
+    defaultMessage: 'Launch Gerdium on start',
   },
   autoLaunchInBackground: {
     id: 'settings.app.form.autoLaunchInBackground',
@@ -53,7 +53,7 @@ const messages = defineMessages({
   },
   runInBackground: {
     id: 'settings.app.form.runInBackground',
-    defaultMessage: 'Keep Ferdium in background when closing the window',
+    defaultMessage: 'Keep Gerdium in background when closing the window',
   },
   startMinimized: {
     id: 'settings.app.form.startMinimized',
@@ -61,19 +61,19 @@ const messages = defineMessages({
   },
   confirmOnQuit: {
     id: 'settings.app.form.confirmOnQuit',
-    defaultMessage: 'Confirm when quitting Ferdium',
+    defaultMessage: 'Confirm when quitting Gerdium',
   },
   enableSystemTray: {
     id: 'settings.app.form.enableSystemTray',
-    defaultMessage: 'Show Ferdium in System Tray',
+    defaultMessage: 'Show Gerdium in System Tray',
   },
   enableMenuBar: {
     id: 'settings.app.form.enableMenuBar',
-    defaultMessage: 'Always show Ferdium in Menu Bar',
+    defaultMessage: 'Always show Gerdium in Menu Bar',
   },
   reloadAfterResume: {
     id: 'settings.app.form.reloadAfterResume',
-    defaultMessage: 'Reload Ferdium after system resume',
+    defaultMessage: 'Reload Gerdium after system resume',
   },
   reloadAfterResumeTime: {
     id: 'settings.app.form.reloadAfterResumeTime',
@@ -82,11 +82,11 @@ const messages = defineMessages({
   },
   minimizeToSystemTray: {
     id: 'settings.app.form.minimizeToSystemTray',
-    defaultMessage: 'Minimize Ferdium to system tray',
+    defaultMessage: 'Minimize Gerdium to system tray',
   },
   closeToSystemTray: {
     id: 'settings.app.form.closeToSystemTray',
-    defaultMessage: 'Close Ferdium to system tray',
+    defaultMessage: 'Close Gerdium to system tray',
   },
   privateNotifications: {
     id: 'settings.app.form.privateNotifications',
@@ -172,7 +172,7 @@ const messages = defineMessages({
   },
   useTouchIdToUnlock: {
     id: 'settings.app.form.useTouchIdToUnlock',
-    defaultMessage: 'Allow using TouchID to unlock Ferdium',
+    defaultMessage: 'Allow using TouchID to unlock Gerdium',
   },
   inactivityLock: {
     id: 'settings.app.form.inactivityLock',
@@ -332,7 +332,7 @@ const messages = defineMessages({
   },
   enableGlobalHideShortcut: {
     id: 'settings.app.form.enableGlobalHideShortcut',
-    defaultMessage: 'Enable Global shortcut to hide Ferdium',
+    defaultMessage: 'Enable Global shortcut to hide Gerdium',
   },
   beta: {
     id: 'settings.app.form.beta',
@@ -344,7 +344,7 @@ const messages = defineMessages({
   },
   enableTodos: {
     id: 'settings.app.form.enableTodos',
-    defaultMessage: 'Enable Ferdium Todos',
+    defaultMessage: 'Enable Gerdium Todos',
   },
   keepAllWorkspacesLoaded: {
     id: 'settings.app.form.keepAllWorkspacesLoaded',
@@ -357,7 +357,7 @@ const messages = defineMessages({
   },
   restartDialogTitle: {
     id: 'settings.app.restart.restartDialogTitle',
-    defaultMessage: 'Ferdium - Relaunch Application',
+    defaultMessage: 'Gerdium - Relaunch Application',
   },
   restartNow: {
     id: 'settings.app.restart.restartNow',
@@ -369,12 +369,12 @@ const messages = defineMessages({
   },
   restartDialogMessage: {
     id: 'settings.app.restart.restartDialogMessage',
-    defaultMessage: 'Do you want to relaunch Ferdium?',
+    defaultMessage: 'Do you want to relaunch Gerdium?',
   },
   restartDialogDetail: {
     id: 'settings.app.restart.restartDialogDetail',
     defaultMessage:
-      'You made a change that requires a restart. This will close Ferdium and restart it.',
+      'You made a change that requires a restart. This will close Gerdium and restart it.',
   },
   sandboxServices: {
     id: 'settings.app.form.sandboxServices',

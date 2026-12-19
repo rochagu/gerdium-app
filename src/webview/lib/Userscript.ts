@@ -27,7 +27,7 @@ export default class Userscript {
   }
 
   /**
-   * Set internal copy of Ferdium's settings.
+   * Set internal copy of Gerdium's settings.
    * This is only used internally and can not be used to change any settings
    *
    * @param {*} settings

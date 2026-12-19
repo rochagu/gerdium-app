@@ -1,7 +1,7 @@
 /**
  * Context Menu builder.
  *
- * Based on "electron-spellchecker"'s  ContextMenuBuilder but customized for Ferdium
+ * Based on "electron-spellchecker"'s  ContextMenuBuilder but customized for Gerdium
  * and for usage with Electron's built-in spellchecker
  *
  * Source: https://github.com/electron-userland/electron-spellchecker/blob/master/src/context-menu-builder.js
@@ -229,7 +229,7 @@ const contextMenuStringTable: ContextMenuStringTable = {
   openInBrowser: () =>
     getTranslatedTextSync('contextMenu.openInBrowser', 'Open in Browser'),
   openInFerdium: () =>
-    getTranslatedTextSync('contextMenu.openInFerdium', 'Open in Ferdium'),
+    getTranslatedTextSync('contextMenu.openInFerdium', 'Open in Gerdium'),
   copyLinkUrl: () =>
     getTranslatedTextSync('contextMenu.copyLinkUrl', 'Copy Link'),
   copyImageUrl: () =>
